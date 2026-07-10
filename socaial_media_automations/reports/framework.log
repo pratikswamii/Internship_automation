@@ -1,0 +1,194 @@
+2026-05-25 11:40:42.668 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:40:42.669 | INFO     | utils.loggers:_dual:67 - TEST START  : test_facebook_blocking[com.facebook.katana]
+2026-05-25 11:40:42.669 | INFO     | utils.loggers:_dual:67 - APP PACKAGE : com.facebook.katana
+2026-05-25 11:40:42.669 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:40:42
+2026-05-25 11:40:42.670 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:40:42.671 | INFO     | utils.loggers:_dual:67 - Checking Appium server: http://127.0.0.1:4723
+2026-05-25 11:40:42.672 | INFO     | utils.loggers:_dual:67 - Launching com.facebook.katana
+2026-05-25 11:40:42.672 | INFO     | utils.loggers:_dual:67 - Creating Appium WebDriver session for: com.facebook.katana
+2026-05-25 11:40:58.247 | INFO     | utils.loggers:_dual:67 - Appium driver session created successfully for: com.facebook.katana
+2026-05-25 11:40:58.248 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:40:58.249 | INFO     | utils.loggers:_dual:67 - TEST START  : test_facebook_blocking
+2026-05-25 11:40:58.249 | INFO     | utils.loggers:_dual:67 - APP PACKAGE : com.facebook.katana
+2026-05-25 11:40:58.249 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:40:58
+2026-05-25 11:40:58.250 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:40:58.250 | INFO     | utils.loggers:_dual:67 - Facebook blocking validation started
+2026-05-25 11:40:58.250 | INFO     | utils.loggers:_dual:67 - Waiting for Facebook homepage to load
+2026-05-25 11:40:58.251 | INFO     | utils.loggers:_dual:67 - Launching application: com.facebook.katana
+2026-05-25 11:41:15.366 | INFO     | utils.loggers:_dual:67 - Screen element count: 95 — screen populated
+2026-05-25 11:41:15.366 | INFO     | utils.loggers:_dual:67 - Application opened successfully: com.facebook.katana
+2026-05-25 11:41:25.366 | INFO     | utils.loggers:_dual:67 - Opening Facebook Reels...
+2026-05-25 11:41:25.561 | INFO     | utils.loggers:_dual:67 - Click succeeded: //*[contains(@content-desc,"Reels")]
+2026-05-25 11:41:25.659 | INFO     | utils.loggers:_dual:67 - Navigating to: Facebook Reels tab
+2026-05-25 11:41:30.659 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 1/15
+2026-05-25 11:41:31.130 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:41:31.130 | INFO     | utils.loggers:_dual:67 - Reel 1 loaded successfully — total loaded: 1
+2026-05-25 11:41:36.029 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 2/15
+2026-05-25 11:41:36.327 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:41:36.328 | INFO     | utils.loggers:_dual:67 - Reel 2 loaded successfully — total loaded: 2
+2026-05-25 11:41:41.061 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 3/15
+2026-05-25 11:41:41.332 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:41:41.332 | INFO     | utils.loggers:_dual:67 - Reel 3 loaded successfully — total loaded: 3
+2026-05-25 11:41:46.110 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 4/15
+2026-05-25 11:41:46.304 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:41:46.304 | INFO     | utils.loggers:_dual:67 - Reel 4 loaded successfully — total loaded: 4
+2026-05-25 11:41:51.055 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 5/15
+2026-05-25 11:41:51.242 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:41:51.242 | INFO     | utils.loggers:_dual:67 - Reel 5 loaded successfully — total loaded: 5
+2026-05-25 11:41:55.965 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 6/15
+2026-05-25 11:41:56.168 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:41:56.168 | INFO     | utils.loggers:_dual:67 - Reel 6 loaded successfully — total loaded: 6
+2026-05-25 11:42:00.895 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 7/15
+2026-05-25 11:42:01.120 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:42:01.121 | INFO     | utils.loggers:_dual:67 - Reel 7 loaded successfully — total loaded: 7
+2026-05-25 11:42:05.856 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 8/15
+2026-05-25 11:42:06.038 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:42:06.038 | INFO     | utils.loggers:_dual:67 - Reel 8 loaded successfully — total loaded: 8
+2026-05-25 11:42:10.810 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 9/15
+2026-05-25 11:42:10.934 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: like
+2026-05-25 11:42:10.934 | INFO     | utils.loggers:_dual:67 - Reel 9 loaded successfully — total loaded: 9
+2026-05-25 11:42:15.676 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 10/15
+2026-05-25 11:42:15.867 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:42:15.867 | INFO     | utils.loggers:_dual:67 - Reel 10 loaded successfully — total loaded: 10
+2026-05-25 11:42:20.600 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 11/15
+2026-05-25 11:42:20.807 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:42:20.807 | INFO     | utils.loggers:_dual:67 - Reel 11 loaded successfully — total loaded: 11
+2026-05-25 11:42:25.558 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 12/15
+2026-05-25 11:42:26.103 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:42:26.104 | INFO     | utils.loggers:_dual:67 - Reel 12 loaded successfully — total loaded: 12
+2026-05-25 11:42:30.857 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 13/15
+2026-05-25 11:42:31.100 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:42:31.101 | INFO     | utils.loggers:_dual:67 - Reel 13 loaded successfully — total loaded: 13
+2026-05-25 11:42:35.881 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 14/15
+2026-05-25 11:42:36.050 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:42:36.051 | INFO     | utils.loggers:_dual:67 - Reel 14 loaded successfully — total loaded: 14
+2026-05-25 11:42:40.778 | INFO     | utils.loggers:_dual:67 - Scrolling Reel 15/15
+2026-05-25 11:42:40.923 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: comment
+2026-05-25 11:42:40.923 | INFO     | utils.loggers:_dual:67 - Reel 15 loaded successfully — total loaded: 15
+2026-05-25 11:42:45.655 | INFO     | utils.loggers:_dual:67 - Total Loaded Reels Count: 15/15
+2026-05-25 11:42:45.656 | INFO     | utils.loggers:_dual:67 - Validation passed: Facebook Reels feed visible
+2026-05-25 11:42:45.656 | INFO     | utils.loggers:_dual:67 - Unblocked
+2026-05-25 11:42:45.656 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:42:45.657 | INFO     | utils.loggers:_dual:67 - TEST END    : test_facebook_blocking
+2026-05-25 11:42:45.657 | INFO     | utils.loggers:_dual:67 - RESULT      : PASS
+2026-05-25 11:42:45.657 | INFO     | utils.loggers:_dual:67 - Unblocked
+2026-05-25 11:42:45.657 | INFO     | utils.loggers:_dual:67 - BLOCKED     : False  |  EXPECTED : False
+2026-05-25 11:42:45.658 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:42:45
+2026-05-25 11:42:45.658 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:42:45.658 | INFO     | utils.loggers:_dual:67 - Assertion PASSED: Facebook expected to be unblocked
+2026-05-25 11:42:45.661 | INFO     | utils.loggers:_dual:67 - Unblocked
+2026-05-25 11:42:45.685 | INFO     | utils.loggers:_dual:67 - Test teardown: test_facebook_blocking[com.facebook.katana]
+2026-05-25 11:46:13.992 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:46:13.993 | INFO     | utils.loggers:_dual:67 - TEST START  : test_hotstar_blocking[in.startv.hotstar]
+2026-05-25 11:46:13.993 | INFO     | utils.loggers:_dual:67 - APP PACKAGE : in.startv.hotstar
+2026-05-25 11:46:13.993 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:46:13
+2026-05-25 11:46:13.994 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:46:13.995 | INFO     | utils.loggers:_dual:67 - Checking Appium server: http://127.0.0.1:4723
+2026-05-25 11:46:13.996 | INFO     | utils.loggers:_dual:67 - Launching in.startv.hotstar
+2026-05-25 11:46:13.996 | INFO     | utils.loggers:_dual:67 - Creating Appium WebDriver session for: in.startv.hotstar
+2026-05-25 11:46:32.215 | INFO     | utils.loggers:_dual:67 - Appium driver session created successfully for: in.startv.hotstar
+2026-05-25 11:46:32.216 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:46:32.217 | INFO     | utils.loggers:_dual:67 - TEST START  : test_hotstar_blocking
+2026-05-25 11:46:32.217 | INFO     | utils.loggers:_dual:67 - APP PACKAGE : in.startv.hotstar
+2026-05-25 11:46:32.217 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:46:32
+2026-05-25 11:46:32.218 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:46:32.218 | INFO     | utils.loggers:_dual:67 - Hotstar blocking validation started
+2026-05-25 11:46:32.219 | INFO     | utils.loggers:_dual:67 - Waiting for Hotstar homepage to load
+2026-05-25 11:46:32.219 | INFO     | utils.loggers:_dual:67 - Launching application: in.startv.hotstar
+2026-05-25 11:46:49.411 | INFO     | utils.loggers:_dual:67 - Screen element count: 46 — screen populated
+2026-05-25 11:46:49.411 | INFO     | utils.loggers:_dual:67 - Application opened successfully: in.startv.hotstar
+2026-05-25 11:47:04.412 | INFO     | utils.loggers:_dual:67 - Opening Hotstar search...
+2026-05-25 11:47:04.766 | INFO     | utils.loggers:_dual:67 - Click succeeded: //*[contains(@content-desc,"Search")]
+2026-05-25 11:47:04.863 | INFO     | utils.loggers:_dual:67 - Navigating to: Hotstar search
+2026-05-25 11:47:04.864 | INFO     | utils.loggers:_dual:67 - Searching Hotstar for: ipl
+2026-05-25 11:47:14.158 | INFO     | utils.loggers:_dual:67 - Hotstar search submitted: ipl
+2026-05-25 11:47:14.159 | INFO     | utils.loggers:_dual:67 - Opening Hotstar IPL video...
+2026-05-25 11:47:42.462 | INFO     | utils.loggers:_dual:67 - Click succeeded: (//android.widget.ImageView)[1]
+2026-05-25 11:47:42.539 | INFO     | utils.loggers:_dual:67 - Navigating to: Hotstar IPL video player
+2026-05-25 11:47:42.539 | INFO     | utils.loggers:_dual:67 - Validating Hotstar playback for 5 minutes...
+2026-05-25 11:47:42.826 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: live
+2026-05-25 11:47:42.827 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 1
+2026-05-25 11:48:03.013 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: pause
+2026-05-25 11:48:03.013 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 2
+2026-05-25 11:48:23.131 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: pause
+2026-05-25 11:48:23.132 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 3
+2026-05-25 11:48:43.265 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: pause
+2026-05-25 11:48:43.266 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 4
+2026-05-25 11:49:03.389 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: pause
+2026-05-25 11:49:03.389 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 5
+2026-05-25 11:49:23.512 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: pause
+2026-05-25 11:49:23.512 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 6
+2026-05-25 11:49:43.631 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: pause
+2026-05-25 11:49:43.631 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 7
+2026-05-25 11:50:03.769 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: pause
+2026-05-25 11:50:03.770 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 8
+2026-05-25 11:50:23.894 | INFO     | utils.loggers:_dual:67 - Media loading confirmed — playback keyword found: pause
+2026-05-25 11:50:23.894 | INFO     | utils.loggers:_dual:67 - Hotstar playback validation count: 9
+2026-05-25 11:50:24.118 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:50:24.119 | INFO     | utils.loggers:_dual:67 - TEST START  : test_instagram_blocking[com.instagram.android]
+2026-05-25 11:50:24.119 | INFO     | utils.loggers:_dual:67 - APP PACKAGE : com.instagram.android
+2026-05-25 11:50:24.119 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:50:24
+2026-05-25 11:50:24.120 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:50:24.120 | INFO     | utils.loggers:_dual:67 - Checking Appium server: http://127.0.0.1:4723
+2026-05-25 11:50:24.121 | INFO     | utils.loggers:_dual:67 - Launching com.instagram.android
+2026-05-25 11:50:24.122 | INFO     | utils.loggers:_dual:67 - Creating Appium WebDriver session for: com.instagram.android
+2026-05-25 11:50:40.749 | INFO     | utils.loggers:_dual:67 - Appium driver session created successfully for: com.instagram.android
+2026-05-25 11:50:40.750 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:50:40.751 | INFO     | utils.loggers:_dual:67 - TEST START  : test_instagram_blocking
+2026-05-25 11:50:40.751 | INFO     | utils.loggers:_dual:67 - APP PACKAGE : com.instagram.android
+2026-05-25 11:50:40.751 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:50:40
+2026-05-25 11:50:40.751 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:50:40.752 | INFO     | utils.loggers:_dual:67 - Instagram blocking validation started
+2026-05-25 11:50:40.752 | INFO     | utils.loggers:_dual:67 - Waiting for Instagram homepage to load
+2026-05-25 11:50:40.752 | INFO     | utils.loggers:_dual:67 - Launching application: com.instagram.android
+2026-05-25 11:50:44.378 | ERROR    | utils.loggers:_dual:67 - Blocked on layer 7
+2026-05-25 11:50:44.378 | ERROR    | utils.loggers:_dual:67 - Failure reason: Test FAILED: test_hotstar_blocking[in.startv.hotstar]
+2026-05-25 11:50:44.383 | WARNING  | utils.loggers:_dual:67 - Could not capture failure screenshot: Message: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+UnknownError: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.command (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\jsonwp-proxy\proxy.js:272:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async AndroidUiautomator2Driver.getScreenshot (C:\Users\Pratik.Swami\.appium\node_modules\appium-uiautomator2-driver\build\lib\commands\screenshot.js:72:19)
+2026-05-25 11:50:44.409 | INFO     | utils.loggers:_dual:67 - Test teardown: test_hotstar_blocking[in.startv.hotstar]
+2026-05-25 11:51:07.074 | INFO     | utils.loggers:_dual:67 - Opening Instagram Reels...
+2026-05-25 11:51:07.095 | WARNING  | utils.loggers:_dual:67 - Click failed — element not found: //*[contains(@content-desc,"Reels")]
+2026-05-25 11:51:07.096 | ERROR    | utils.loggers:_dual:67 - Failure reason: Instagram Reels tab not found — app may not have loaded
+2026-05-25 11:51:12.096 | ERROR    | utils.loggers:_dual:67 - Failure reason: Unable to open Instagram Reels
+2026-05-25 11:51:12.097 | ERROR    | utils.loggers:_dual:67 - Blocked on layer 7
+2026-05-25 11:51:12.097 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:51:12.097 | INFO     | utils.loggers:_dual:67 - TEST END    : test_instagram_blocking
+2026-05-25 11:51:12.098 | INFO     | utils.loggers:_dual:67 - RESULT      : FAIL
+2026-05-25 11:51:12.098 | ERROR    | utils.loggers:_dual:67 - Blocked on layer 7
+2026-05-25 11:51:12.098 | INFO     | utils.loggers:_dual:67 - BLOCKED     : True  |  EXPECTED : False
+2026-05-25 11:51:12.099 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:51:12
+2026-05-25 11:51:12.099 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:51:12.099 | ERROR    | utils.loggers:_dual:67 - Assertion FAILED: Instagram blocked=True expected=False
+2026-05-25 11:51:12.100 | ERROR    | utils.loggers:_dual:67 - Failure reason: Instagram assertion failed — blocked=True expected=False
+2026-05-25 11:51:12.371 | ERROR    | utils.loggers:_dual:67 - Blocked on layer 7
+2026-05-25 11:51:12.371 | ERROR    | utils.loggers:_dual:67 - Failure reason: Test FAILED: test_instagram_blocking[com.instagram.android]
+2026-05-25 11:51:12.377 | WARNING  | utils.loggers:_dual:67 - Could not capture failure screenshot: Message: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+UnknownError: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.command (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\jsonwp-proxy\proxy.js:272:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async AndroidUiautomator2Driver.getScreenshot (C:\Users\Pratik.Swami\.appium\node_modules\appium-uiautomator2-driver\build\lib\commands\screenshot.js:72:19)
+2026-05-25 11:51:12.392 | INFO     | utils.loggers:_dual:67 - Test teardown: test_instagram_blocking[com.instagram.android]
+2026-05-25 11:51:26.088 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:51:26.089 | INFO     | utils.loggers:_dual:67 - TEST START  : test_instagram_blocking[com.instagram.android]
+2026-05-25 11:51:26.090 | INFO     | utils.loggers:_dual:67 - APP PACKAGE : com.instagram.android
+2026-05-25 11:51:26.090 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:51:26
+2026-05-25 11:51:26.091 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:51:26.092 | INFO     | utils.loggers:_dual:67 - Checking Appium server: http://127.0.0.1:4723
+2026-05-25 11:51:26.092 | INFO     | utils.loggers:_dual:67 - Launching com.instagram.android
+2026-05-25 11:51:26.093 | INFO     | utils.loggers:_dual:67 - Creating Appium WebDriver session for: com.instagram.android
+2026-05-25 11:51:42.161 | INFO     | utils.loggers:_dual:67 - Appium driver session created successfully for: com.instagram.android
+2026-05-25 11:51:42.161 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:51:42.162 | INFO     | utils.loggers:_dual:67 - TEST START  : test_instagram_blocking
+2026-05-25 11:51:42.162 | INFO     | utils.loggers:_dual:67 - APP PACKAGE : com.instagram.android
+2026-05-25 11:51:42.162 | INFO     | utils.loggers:_dual:67 - TIMESTAMP   : 2026-05-25 11:51:42
+2026-05-25 11:51:42.163 | INFO     | utils.loggers:_dual:67 - ============================================================
+2026-05-25 11:51:42.163 | INFO     | utils.loggers:_dual:67 - Instagram blocking validation started
+2026-05-25 11:51:42.163 | INFO     | utils.loggers:_dual:67 - Waiting for Instagram homepage to load
+2026-05-25 11:51:42.164 | INFO     | utils.loggers:_dual:67 - Launching application: com.instagram.android
+2026-05-25 11:52:00.134 | INFO     | utils.loggers:_dual:67 - Screen element count: 163 — screen populated
+2026-05-25 11:52:00.134 | INFO     | utils.loggers:_dual:67 - Application opened successfully: com.instagram.android

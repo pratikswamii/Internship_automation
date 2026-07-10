@@ -1,0 +1,8 @@
+appium-python-client
+pytest
+pytest-html
+loguru
+
+
+
+python -m pytest test_facebook.py --html=report.html --self-contained-html

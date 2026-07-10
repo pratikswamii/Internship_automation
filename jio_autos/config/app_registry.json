@@ -1,0 +1,4 @@
+{
+  "package": "com.jio.home",
+  "activity": "com.jio.home.cleanarchitecture.common.screen.JioHomeLaunchActivity"
+}

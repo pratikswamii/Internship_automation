@@ -1,0 +1,1454 @@
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Appium driver session created successfully for: com.netflix.mediaclient
+Test started: test_netflix_blocking
+Netflix blocking validation started
+Page loading started: Netflix homepage
+Launching app: com.netflix.mediaclient
+Blank screen detected
+Blank screen detected immediately after launching com.netflix.mediaclient
+Selecting Netflix profile...
+Element click failed: (//android.widget.ImageView)[1]
+Netflix profile selection failed — element not found
+Opening first Netflix content...
+Element click failed: (//android.widget.ImageView)[3]
+Failure reason: First content item not clickable — possible blank or blocked screen
+Failure reason: Unable to click Netflix content — treating as blocked
+Blocked on Layer 7
+Test completed: test_netflix_blocking
+Assertion result: PASS
+Assertion passed: Netflix blocked=True expected=True
+Application accessible: test_netflix_blocking[com.netflix.mediaclient]
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Appium driver session created successfully for: com.netflix.mediaclient
+Test started: test_netflix_blocking
+Netflix blocking validation started
+Page loading started: Netflix homepage
+Launching app: com.netflix.mediaclient
+Blank screen detected
+Blank screen detected immediately after launching com.netflix.mediaclient
+Selecting Netflix profile...
+Element click failed: (//android.widget.ImageView)[1]
+Netflix profile selection failed — element not found
+Opening first Netflix content...
+Element click failed: (//android.widget.ImageView)[3]
+Failure reason: First content item not clickable — possible blank or blocked screen
+Failure reason: Unable to click Netflix content — treating as blocked
+Blocked on Layer 7
+Test completed: test_netflix_blocking
+Assertion result: PASS
+Assertion passed: Netflix blocked=True expected=True
+Application accessible: test_netflix_blocking[com.netflix.mediaclient]
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Appium driver session created successfully for: com.netflix.mediaclient
+Test started: test_netflix_blocking
+Netflix blocking validation started
+Page loading started: Netflix homepage
+Launching app: com.netflix.mediaclient
+Blank screen detected
+Blank screen detected immediately after launching com.netflix.mediaclient
+Selecting Netflix profile...
+Element click failed: (//android.widget.ImageView)[1]
+Netflix profile selection failed — element not found
+Opening first Netflix content...
+Element click failed: (//android.widget.ImageView)[3]
+Failure reason: First content item not clickable — possible blank or blocked screen
+Failure reason: Unable to click Netflix content — treating as blocked
+Blocked on Layer 7
+Test completed: test_netflix_blocking
+Assertion result: PASS
+Assertion passed: Netflix blocked=True expected=True
+Application accessible: test_netflix_blocking[com.netflix.mediaclient]
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.jio.media.jiobeats
+Creating Appium WebDriver session for: com.jio.media.jiobeats
+Appium driver session created successfully for: com.jio.media.jiobeats
+Test started: test_jiosaavn_blocking
+JioSaavn blocking validation started
+Page loading started: JioSaavn homepage
+Launching app: com.jio.media.jiobeats
+Screen element count: 148 — screen populated
+App opened successfully: com.jio.media.jiobeats
+Opening JioSaavn search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: JioSaavn search
+Searching JioSaavn for: perfect
+JioSaavn search submitted: perfect
+Opening first JioSaavn song...
+JioSaavn song locator attempt 1: (//android.widget.TextView)[1]
+JioSaavn song playback screen opened
+Validating JioSaavn song playback...
+Network error detected
+Network error detected
+Media/content not loading
+Failure reason: JioSaavn audio playback not sustained
+Blocked on Layer 7
+Test completed: test_jiosaavn_blocking
+Assertion result: FAIL
+Assertion failed: JioSaavn blocked=True expected=False
+Failure reason: JioSaavn assertion failed — blocked=True expected=False
+Application blocked: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Failure reason: Test failed: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Screenshot saved: screenshots\FAIL_test_jiosaavn_blocking[com.jio.media.jiobeats]_1778762830.png
+Screenshot captured: screenshots\FAIL_test_jiosaavn_blocking[com.jio.media.jiobeats]_1778762830.png
+Test completed: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Assertion result: PASS
+Test started: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.jio.media.jiobeats
+Creating Appium WebDriver session for: com.jio.media.jiobeats
+Appium driver session created successfully for: com.jio.media.jiobeats
+Test started: test_jiosaavn_blocking
+JioSaavn blocking validation started
+Page loading started: JioSaavn homepage
+Launching app: com.jio.media.jiobeats
+Screen element count: 147 — screen populated
+App opened successfully: com.jio.media.jiobeats
+Opening JioSaavn search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: JioSaavn search
+Searching JioSaavn for: perfect
+JioSaavn search submitted: perfect
+Opening first JioSaavn song...
+JioSaavn song locator attempt 1: (//android.widget.TextView)[1]
+JioSaavn song playback screen opened
+Validating JioSaavn song playback...
+Application blocked: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Failure reason: Test failed: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Screenshot saved: screenshots\FAIL_test_jiosaavn_blocking[com.jio.media.jiobeats]_1778763025.png
+Screenshot captured: screenshots\FAIL_test_jiosaavn_blocking[com.jio.media.jiobeats]_1778763025.png
+Test completed: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Assertion result: PASS
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Appium driver session created successfully for: com.facebook.katana
+Test started: test_facebook_blocking
+Facebook blocking validation started
+Page loading started: Facebook homepage
+Launching app: com.facebook.katana
+Screen element count: 87 — screen populated
+App opened successfully: com.facebook.katana
+Opening Facebook Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Facebook Reels tab
+Scrolling Reel 1/15
+Application blocked: test_facebook_blocking[com.facebook.katana]
+Failure reason: Test failed: test_facebook_blocking[com.facebook.katana]
+Screenshot saved: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778763132.png
+Screenshot captured: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778763132.png
+Test completed: test_facebook_blocking[com.facebook.katana]
+Assertion result: PASS
+Test started: test_hotstar_blocking[in.startv.hotstar]
+Checking Appium server: http://127.0.0.1:4723
+Launching in.startv.hotstar
+Creating Appium WebDriver session for: in.startv.hotstar
+Appium driver session created successfully for: in.startv.hotstar
+Test started: test_hotstar_blocking
+Hotstar blocking validation started
+Page loading started: Hotstar homepage
+Launching app: in.startv.hotstar
+Blank screen detected
+Blank screen detected immediately after launching in.startv.hotstar
+Opening Hotstar search...
+Element click failed: //*[contains(@content-desc,"Search")]
+Failure reason: Hotstar search button not found
+Blocked on Layer 7
+Test completed: test_hotstar_blocking
+Assertion result: FAIL
+Assertion failed: Hotstar blocked=True expected=False
+Failure reason: Hotstar assertion failed — blocked=True expected=False
+Application blocked: test_hotstar_blocking[in.startv.hotstar]
+Failure reason: Test failed: test_hotstar_blocking[in.startv.hotstar]
+Screenshot saved: screenshots\FAIL_test_hotstar_blocking[in.startv.hotstar]_1778763257.png
+Screenshot captured: screenshots\FAIL_test_hotstar_blocking[in.startv.hotstar]_1778763257.png
+Test completed: test_hotstar_blocking[in.startv.hotstar]
+Assertion result: PASS
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Appium driver session created successfully for: com.facebook.katana
+Test started: test_facebook_blocking
+Facebook blocking validation started
+Page loading started: Facebook homepage
+Launching app: com.facebook.katana
+Screen element count: 91 — screen populated
+App opened successfully: com.facebook.katana
+Opening Facebook Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Facebook Reels tab
+Scrolling Reel 1/15
+Application blocked: test_facebook_blocking[com.facebook.katana]
+Failure reason: Test failed: test_facebook_blocking[com.facebook.katana]
+Screenshot saved: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778764091.png
+Screenshot captured: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778764091.png
+Test completed: test_facebook_blocking[com.facebook.katana]
+Assertion result: PASS
+Test started: test_hotstar_blocking[in.startv.hotstar]
+Checking Appium server: http://127.0.0.1:4723
+Launching in.startv.hotstar
+Creating Appium WebDriver session for: in.startv.hotstar
+Appium driver session created successfully for: in.startv.hotstar
+Test started: test_hotstar_blocking
+Hotstar blocking validation started
+Page loading started: Hotstar homepage
+Launching app: in.startv.hotstar
+Screen element count: 46 — screen populated
+App opened successfully: in.startv.hotstar
+Opening Hotstar search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: Hotstar search
+Searching Hotstar for: ipl
+Hotstar search submitted: ipl
+Opening Hotstar IPL video...
+Element clicked successfully: (//android.widget.ImageView)[1]
+Navigation successful: Hotstar IPL video player
+Validating Hotstar playback for 5 minutes...
+Application blocked: test_hotstar_blocking[in.startv.hotstar]
+Failure reason: Test failed: test_hotstar_blocking[in.startv.hotstar]
+Screenshot saved: screenshots\FAIL_test_hotstar_blocking[in.startv.hotstar]_1778764184.png
+Screenshot captured: screenshots\FAIL_test_hotstar_blocking[in.startv.hotstar]_1778764184.png
+Test completed: test_hotstar_blocking[in.startv.hotstar]
+Assertion result: PASS
+Test started: test_instagram_blocking[com.instagram.android]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.instagram.android
+Creating Appium WebDriver session for: com.instagram.android
+Appium driver session created successfully for: com.instagram.android
+Test started: test_instagram_blocking
+Instagram blocking validation started
+Page loading started: Instagram homepage
+Launching app: com.instagram.android
+Screen element count: 134 — screen populated
+App opened successfully: com.instagram.android
+Opening Instagram Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Instagram Reels tab
+Scrolling Reel 1/15
+Application blocked: test_instagram_blocking[com.instagram.android]
+Failure reason: Test failed: test_instagram_blocking[com.instagram.android]
+Could not capture screenshot: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.validateScreenshot(ScreenshotHelper.java:201)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:139)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:60)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:77)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:267)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:261)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:434)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:361)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:325)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:249)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:172)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:923)
+
+Test completed: test_instagram_blocking[com.instagram.android]
+Assertion result: PASS
+Test started: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.jio.media.jiobeats
+Creating Appium WebDriver session for: com.jio.media.jiobeats
+Appium driver session created successfully for: com.jio.media.jiobeats
+Test started: test_jiosaavn_blocking
+JioSaavn blocking validation started
+Page loading started: JioSaavn homepage
+Launching app: com.jio.media.jiobeats
+Screen element count: 190 — screen populated
+App opened successfully: com.jio.media.jiobeats
+Opening JioSaavn search...
+Element click failed: //*[contains(@content-desc,"Search")]
+Failure reason: JioSaavn search button not found
+Blocked on Layer 7
+Test completed: test_jiosaavn_blocking
+Assertion result: FAIL
+Assertion failed: JioSaavn blocked=True expected=False
+Failure reason: JioSaavn assertion failed — blocked=True expected=False
+Application blocked: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Failure reason: Test failed: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Could not capture screenshot: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.validateScreenshot(ScreenshotHelper.java:201)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:139)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:60)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:77)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:267)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:261)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:434)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:361)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:325)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:249)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:172)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:923)
+
+Test completed: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Assertion result: PASS
+Test started: test_linkedin_blocking[com.linkedin.android]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.linkedin.android
+Creating Appium WebDriver session for: com.linkedin.android
+Appium driver session created successfully for: com.linkedin.android
+Test started: test_linkedin_blocking
+LinkedIn blocking validation started
+Page loading started: LinkedIn homepage
+Launching app: com.linkedin.android
+Screen element count: 131 — screen populated
+App opened successfully: com.linkedin.android
+Opening LinkedIn search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: LinkedIn search
+Performing LinkedIn search: jio
+Element clicked successfully: //android.widget.EditText
+LinkedIn search submitted: jio
+Validating LinkedIn search results...
+LinkedIn loaded keyword found: jio
+Page loaded successfully: LinkedIn search results
+
+LINKEDIN BLOCKED: False
+Application accessible
+Test completed: test_linkedin_blocking
+Assertion result: PASS
+Assertion passed: LinkedIn blocked=False (informational only)
+Application accessible: test_linkedin_blocking[com.linkedin.android]
+Test completed: test_linkedin_blocking[com.linkedin.android]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Appium driver session created successfully for: com.netflix.mediaclient
+Test started: test_netflix_blocking
+Netflix blocking validation started
+Page loading started: Netflix homepage
+Launching app: com.netflix.mediaclient
+Screen element count: 40 — screen populated
+App opened successfully: com.netflix.mediaclient
+Selecting Netflix profile...
+Element clicked successfully: (//android.widget.ImageView)[1]
+Netflix profile selected
+Opening first Netflix content...
+Element clicked successfully: (//android.widget.ImageView)[3]
+First Netflix content item clicked
+Validating Netflix playback...
+Network error detected
+Network error detected
+Failure reason: Netflix playback validation failed — treating as blocked
+Blocked on Layer 7
+Test completed: test_netflix_blocking
+Assertion result: PASS
+Assertion passed: Netflix blocked=True expected=True
+Application accessible: test_netflix_blocking[com.netflix.mediaclient]
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_reddit_blocking[com.reddit.frontpage]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.reddit.frontpage
+Creating Appium WebDriver session for: com.reddit.frontpage
+Appium driver session created successfully for: com.reddit.frontpage
+Test started: test_reddit_blocking
+Reddit blocking validation started
+Page loading started: Reddit feed
+Launching app: com.reddit.frontpage
+Screen element count: 85 — screen populated
+App opened successfully: com.reddit.frontpage
+Checking Reddit feed — iteration 1/5
+Reddit feed loaded — 4 content keywords found
+Checking Reddit feed — iteration 2/5
+Reddit feed loaded — 4 content keywords found
+Checking Reddit feed — iteration 3/5
+Reddit feed loaded — 4 content keywords found
+Checking Reddit feed — iteration 4/5
+Reddit feed loaded — 4 content keywords found
+Checking Reddit feed — iteration 5/5
+Reddit feed loaded — 4 content keywords found
+Page loaded successfully: Reddit feed
+Application accessible
+Test completed: test_reddit_blocking
+Assertion result: PASS
+Assertion passed: Reddit blocked=False (informational only)
+Application accessible: test_reddit_blocking[com.reddit.frontpage]
+Test completed: test_reddit_blocking[com.reddit.frontpage]
+Assertion result: PASS
+Test started: test_snapchat_blocking[com.snapchat.android]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.snapchat.android
+Creating Appium WebDriver session for: com.snapchat.android
+Appium driver session created successfully for: com.snapchat.android
+Test started: test_snapchat_blocking
+Snapchat blocking validation started
+Page loading started: Snapchat Spotlight feed
+Launching app: com.snapchat.android
+Opening Snapchat Spotlight...
+Element click failed: //*[contains(@content-desc,"Spotlight")]
+Snapchat Spotlight tab not found — continuing anyway
+Snapchat page-change check 1/15
+Application blocked: test_snapchat_blocking[com.snapchat.android]
+Failure reason: Test failed: test_snapchat_blocking[com.snapchat.android]
+Could not capture screenshot: Message: A session is either terminated or not started; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+NoSuchDriverError: A session is either terminated or not started
+    at asyncHandler (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:339:23)
+    at C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:493:36
+    at Layer.handleRequest (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:295:15
+    at param (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:600:14)
+    at param (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:664:3)
+    at next (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at logger (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\morgan\index.js:144:5)
+    at Layer.handleRequest (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:342:13)
+    at C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:297:9
+    at processParams (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:582:12)
+    at next (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at read (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Pratik.Swami\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:342:13)
+Test completed: test_snapchat_blocking[com.snapchat.android]
+Assertion result: PASS
+Test started: test_sonyliv_blocking[com.sonyliv]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.sonyliv
+Creating Appium WebDriver session for: com.sonyliv
+Test completed: test_sonyliv_blocking[com.sonyliv]
+Assertion result: PASS
+Test started: test_telegram_blocking[org.telegram.messenger]
+Checking Appium server: http://127.0.0.1:4723
+Launching org.telegram.messenger
+Creating Appium WebDriver session for: org.telegram.messenger
+Test completed: test_telegram_blocking[org.telegram.messenger]
+Assertion result: PASS
+Test started: test_urls_blocking[com.android.chrome]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.android.chrome
+Creating Appium WebDriver session for: com.android.chrome
+Test completed: test_urls_blocking[com.android.chrome]
+Assertion result: PASS
+Test started: test_whatsapp_blocking[com.whatsapp]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.whatsapp
+Creating Appium WebDriver session for: com.whatsapp
+Test completed: test_whatsapp_blocking[com.whatsapp]
+Assertion result: PASS
+Test started: test_youtube_blocking[com.google.android.youtube]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.google.android.youtube
+Creating Appium WebDriver session for: com.google.android.youtube
+Test completed: test_youtube_blocking[com.google.android.youtube]
+Assertion result: PASS
+Test started: test_zee5_blocking[com.graymatrix.did]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.graymatrix.did
+Creating Appium WebDriver session for: com.graymatrix.did
+Test completed: test_zee5_blocking[com.graymatrix.did]
+Assertion result: PASS
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Appium driver session created successfully for: com.facebook.katana
+Test started: test_facebook_blocking
+Facebook blocking validation started
+Page loading started: Facebook homepage
+Launching app: com.facebook.katana
+Screen element count: 90 — screen populated
+App opened successfully: com.facebook.katana
+Opening Facebook Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Facebook Reels tab
+Scrolling Reel 1/15
+Application blocked: test_facebook_blocking[com.facebook.katana]
+Failure reason: Test failed: test_facebook_blocking[com.facebook.katana]
+Screenshot saved: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778818003.png
+Screenshot captured: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778818003.png
+Test completed: test_facebook_blocking[com.facebook.katana]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Appium driver session created successfully for: com.netflix.mediaclient
+Test started: test_netflix_blocking
+Netflix blocking validation started
+Page loading started: Netflix homepage
+Launching app: com.netflix.mediaclient
+Screen element count: 40 — screen populated
+App opened successfully: com.netflix.mediaclient
+Selecting Netflix profile...
+Element clicked successfully: (//android.widget.ImageView)[1]
+Netflix profile selected
+Opening first Netflix content...
+Element clicked successfully: (//android.widget.ImageView)[3]
+First Netflix content item clicked
+Validating Netflix playback...
+Network error detected
+Network error detected
+Failure reason: Netflix playback validation failed — treating as blocked
+Blocked on Layer 7
+Test completed: test_netflix_blocking
+Assertion result: PASS
+Assertion passed: Netflix blocked=True expected=True
+Application accessible: test_netflix_blocking[com.netflix.mediaclient]
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Appium driver session created successfully for: com.netflix.mediaclient
+Test started: test_netflix_blocking
+Netflix blocking validation started
+Page loading started: Netflix homepage
+Launching app: com.netflix.mediaclient
+Screen element count: 40 — screen populated
+App opened successfully: com.netflix.mediaclient
+Selecting Netflix profile...
+Element clicked successfully: (//android.widget.ImageView)[1]
+Netflix profile selected
+Opening first Netflix content...
+Element clicked successfully: (//android.widget.ImageView)[3]
+First Netflix content item clicked
+Validating Netflix playback...
+Network error detected
+Network error detected
+Failure reason: Netflix playback validation failed — treating as blocked
+Blocked on Layer 7
+Test completed: test_netflix_blocking
+Assertion result: PASS
+Assertion passed: Netflix blocked=True expected=True
+Application accessible: test_netflix_blocking[com.netflix.mediaclient]
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Assertion result: PASS
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Appium driver session created successfully for: com.netflix.mediaclient
+Test started: test_netflix_blocking
+Netflix blocking validation started
+Page loading started: Netflix homepage
+Launching app: com.netflix.mediaclient
+Screen element count: 40 — screen populated
+App opened successfully: com.netflix.mediaclient
+Selecting Netflix profile...
+Element clicked successfully: (//android.widget.ImageView)[1]
+Netflix profile selected
+Opening first Netflix content...
+Element clicked successfully: (//android.widget.ImageView)[3]
+First Netflix content item clicked
+Validating Netflix playback...
+Network error detected
+Network error detected
+Failure reason: Netflix playback validation failed — treating as blocked
+Blocked on Layer 7
+Test completed: test_netflix_blocking
+Assertion result: PASS
+Assertion passed: Netflix blocked=True expected=True
+Application accessible: test_netflix_blocking[com.netflix.mediaclient]
+Could not capture pass screenshot: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.validateScreenshot(ScreenshotHelper.java:201)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:139)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:60)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:77)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:267)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:261)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:434)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:361)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:325)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:249)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:172)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:923)
+
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Appium driver session created successfully for: com.facebook.katana
+Test started: test_facebook_blocking
+Facebook blocking validation started
+Page loading started: Facebook homepage
+Launching app: com.facebook.katana
+Screen element count: 93 — screen populated
+App opened successfully: com.facebook.katana
+Opening Facebook Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Facebook Reels tab
+Scrolling Reel 1/15
+Application blocked: test_facebook_blocking[com.facebook.katana]
+Failure reason: Test failed: test_facebook_blocking[com.facebook.katana]
+Screenshot saved: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778830930.png
+Screenshot captured: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778830930.png
+Test completed: test_facebook_blocking[com.facebook.katana]
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Appium driver session created successfully for: com.facebook.katana
+Test started: test_facebook_blocking
+Facebook blocking validation started
+Page loading started: Facebook homepage
+Launching app: com.facebook.katana
+Screen element count: 95 — screen populated
+App opened successfully: com.facebook.katana
+Opening Facebook Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Facebook Reels tab
+Scrolling Reel 1/15
+Application blocked: test_facebook_blocking[com.facebook.katana]
+Failure reason: Test failed: test_facebook_blocking[com.facebook.katana]
+Screenshot saved: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778831002.png
+Screenshot captured: screenshots\FAIL_test_facebook_blocking[com.facebook.katana]_1778831002.png
+Test completed: test_facebook_blocking[com.facebook.katana]
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Appium driver session created successfully for: com.facebook.katana
+Test started: test_facebook_blocking
+Facebook blocking validation started
+Page loading started: Facebook homepage
+Launching app: com.facebook.katana
+Screen element count: 98 — screen populated
+App opened successfully: com.facebook.katana
+Opening Facebook Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Facebook Reels tab
+Scrolling Reel 1/15
+Media loaded successfully: comment
+Reel 1 loaded successfully — total loaded: 1
+Scrolling Reel 2/15
+Media loaded successfully: comment
+Reel 2 loaded successfully — total loaded: 2
+Scrolling Reel 3/15
+Media loaded successfully: comment
+Reel 3 loaded successfully — total loaded: 3
+Scrolling Reel 4/15
+Media loaded successfully: comment
+Reel 4 loaded successfully — total loaded: 4
+Scrolling Reel 5/15
+Media loaded successfully: comment
+Reel 5 loaded successfully — total loaded: 5
+Scrolling Reel 6/15
+Media loaded successfully: comment
+Reel 6 loaded successfully — total loaded: 6
+Scrolling Reel 7/15
+Media loaded successfully: comment
+Reel 7 loaded successfully — total loaded: 7
+Scrolling Reel 8/15
+Media loaded successfully: comment
+Reel 8 loaded successfully — total loaded: 8
+Scrolling Reel 9/15
+Media loaded successfully: comment
+Reel 9 loaded successfully — total loaded: 9
+Scrolling Reel 10/15
+Media loaded successfully: comment
+Reel 10 loaded successfully — total loaded: 10
+Scrolling Reel 11/15
+Media loaded successfully: comment
+Reel 11 loaded successfully — total loaded: 11
+Scrolling Reel 12/15
+Media loaded successfully: comment
+Reel 12 loaded successfully — total loaded: 12
+Scrolling Reel 13/15
+Media loaded successfully: comment
+Reel 13 loaded successfully — total loaded: 13
+Scrolling Reel 14/15
+Media loaded successfully: comment
+Reel 14 loaded successfully — total loaded: 14
+Scrolling Reel 15/15
+Media loaded successfully: comment
+Reel 15 loaded successfully — total loaded: 15
+Total Loaded Reels Count: 15/15
+Page loaded successfully: Facebook Reels feed
+Application accessible
+Test completed: test_facebook_blocking
+Assertion result: PASS
+Assertion passed: Facebook expected to be unblocked
+Application accessible: test_facebook_blocking[com.facebook.katana]
+Pass screenshot captured: screenshots\PASS_test_facebook_blocking[com.facebook.katana]_1778831310.png
+Test completed: test_facebook_blocking[com.facebook.katana]
+Test started: test_hotstar_blocking[in.startv.hotstar]
+Checking Appium server: http://127.0.0.1:4723
+Launching in.startv.hotstar
+Creating Appium WebDriver session for: in.startv.hotstar
+Appium driver session created successfully for: in.startv.hotstar
+Test started: test_hotstar_blocking
+Hotstar blocking validation started
+Page loading started: Hotstar homepage
+Launching app: in.startv.hotstar
+Blank screen detected
+Blank screen detected immediately after launching in.startv.hotstar
+Opening Hotstar search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: Hotstar search
+Searching Hotstar for: ipl
+Hotstar search submitted: ipl
+Opening Hotstar IPL video...
+Element clicked successfully: (//android.widget.ImageView)[1]
+Navigation successful: Hotstar IPL video player
+Validating Hotstar playback for 5 minutes...
+Media loaded successfully: live
+Hotstar playback validation count: 1
+Media loaded successfully: pause
+Hotstar playback validation count: 2
+Media loaded successfully: pause
+Hotstar playback validation count: 3
+Media loaded successfully: pause
+Hotstar playback validation count: 4
+Media loaded successfully: pause
+Hotstar playback validation count: 5
+Media loaded successfully: pause
+Hotstar playback validation count: 6
+Media loaded successfully: pause
+Hotstar playback validation count: 7
+Media loaded successfully: pause
+Hotstar playback validation count: 8
+Media loaded successfully: pause
+Hotstar playback validation count: 9
+Media loaded successfully: pause
+Hotstar playback validation count: 10
+Media loaded successfully: pause
+Hotstar playback validation count: 11
+Media loaded successfully: pause
+Hotstar playback validation count: 12
+Media loaded successfully: pause
+Hotstar playback validation count: 13
+Media loaded successfully: pause
+Hotstar playback validation count: 14
+Media loaded successfully: pause
+Hotstar playback validation count: 15
+Page loaded successfully: Hotstar IPL video playback
+Application accessible
+Test completed: test_hotstar_blocking
+Assertion result: PASS
+Assertion passed: Hotstar blocked=False expected=False
+Application accessible: test_hotstar_blocking[in.startv.hotstar]
+Could not capture pass screenshot: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.validateScreenshot(ScreenshotHelper.java:201)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:139)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:60)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:77)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:267)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:261)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:434)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:361)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:325)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:249)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:172)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:923)
+
+Test completed: test_hotstar_blocking[in.startv.hotstar]
+Test started: test_facebook_blocking[com.facebook.katana]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.facebook.katana
+Creating Appium WebDriver session for: com.facebook.katana
+Appium driver session created successfully for: com.facebook.katana
+Test started: test_facebook_blocking
+Facebook blocking validation started
+Page loading started: Facebook homepage
+Launching app: com.facebook.katana
+Screen element count: 95 — screen populated
+App opened successfully: com.facebook.katana
+Opening Facebook Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Facebook Reels tab
+Scrolling Reel 1/15
+Media loaded successfully: comment
+Reel 1 loaded successfully — total loaded: 1
+Scrolling Reel 2/15
+Media loaded successfully: comment
+Reel 2 loaded successfully — total loaded: 2
+Scrolling Reel 3/15
+Media loaded successfully: comment
+Reel 3 loaded successfully — total loaded: 3
+Scrolling Reel 4/15
+Media loaded successfully: comment
+Reel 4 loaded successfully — total loaded: 4
+Scrolling Reel 5/15
+Media loaded successfully: comment
+Reel 5 loaded successfully — total loaded: 5
+Scrolling Reel 6/15
+Media loaded successfully: comment
+Reel 6 loaded successfully — total loaded: 6
+Scrolling Reel 7/15
+Media loaded successfully: comment
+Reel 7 loaded successfully — total loaded: 7
+Scrolling Reel 8/15
+Media loaded successfully: comment
+Reel 8 loaded successfully — total loaded: 8
+Scrolling Reel 9/15
+Media loaded successfully: comment
+Reel 9 loaded successfully — total loaded: 9
+Scrolling Reel 10/15
+Media loaded successfully: comment
+Reel 10 loaded successfully — total loaded: 10
+Scrolling Reel 11/15
+Media loaded successfully: comment
+Reel 11 loaded successfully — total loaded: 11
+Scrolling Reel 12/15
+Media loaded successfully: comment
+Reel 12 loaded successfully — total loaded: 12
+Scrolling Reel 13/15
+Media loaded successfully: comment
+Reel 13 loaded successfully — total loaded: 13
+Scrolling Reel 14/15
+Media loaded successfully: comment
+Reel 14 loaded successfully — total loaded: 14
+Scrolling Reel 15/15
+Media loaded successfully: comment
+Reel 15 loaded successfully — total loaded: 15
+Total Loaded Reels Count: 15/15
+Page loaded successfully: Facebook Reels feed
+Application accessible
+Test completed: test_facebook_blocking
+Assertion result: PASS
+Assertion passed: Facebook expected to be unblocked
+Application accessible: test_facebook_blocking[com.facebook.katana]
+Pass screenshot captured: screenshots\PASS_test_facebook_blocking[com.facebook.katana]_1778831967.png
+Test completed: test_facebook_blocking[com.facebook.katana]
+Test started: test_hotstar_blocking[in.startv.hotstar]
+Checking Appium server: http://127.0.0.1:4723
+Launching in.startv.hotstar
+Creating Appium WebDriver session for: in.startv.hotstar
+Appium driver session created successfully for: in.startv.hotstar
+Test started: test_hotstar_blocking
+Hotstar blocking validation started
+Page loading started: Hotstar homepage
+Launching app: in.startv.hotstar
+Screen element count: 62 — screen populated
+App opened successfully: in.startv.hotstar
+Opening Hotstar search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: Hotstar search
+Searching Hotstar for: ipl
+Hotstar search submitted: ipl
+Opening Hotstar IPL video...
+Element click failed: (//android.widget.ImageView)[1]
+Failure reason: Hotstar video item not found
+Failure reason: Could not open Hotstar IPL video
+Blocked on Layer 7
+Test completed: test_hotstar_blocking
+Assertion result: FAIL
+Assertion failed: Hotstar blocked=True expected=False
+Failure reason: Hotstar assertion failed — blocked=True expected=False
+Application blocked: test_hotstar_blocking[in.startv.hotstar]
+Failure reason: Test failed: test_hotstar_blocking[in.startv.hotstar]
+Screenshot saved: screenshots\FAIL_test_hotstar_blocking[in.startv.hotstar]_1778832064.png
+Screenshot captured: screenshots\FAIL_test_hotstar_blocking[in.startv.hotstar]_1778832064.png
+Test completed: test_hotstar_blocking[in.startv.hotstar]
+Test started: test_instagram_blocking[com.instagram.android]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.instagram.android
+Creating Appium WebDriver session for: com.instagram.android
+Appium driver session created successfully for: com.instagram.android
+Test started: test_instagram_blocking
+Instagram blocking validation started
+Page loading started: Instagram homepage
+Launching app: com.instagram.android
+Screen element count: 108 — screen populated
+App opened successfully: com.instagram.android
+Opening Instagram Reels...
+Element clicked successfully: //*[contains(@content-desc,"Reels")]
+Navigation successful: Instagram Reels tab
+Scrolling Reel 1/15
+Reel 1 failed to load
+Scrolling Reel 2/15
+Media loaded successfully: like
+Reel 2 loaded — total: 1
+Scrolling Reel 3/15
+Media loaded successfully: like
+Reel 3 loaded — total: 2
+Scrolling Reel 4/15
+Media loaded successfully: like
+Reel 4 loaded — total: 3
+Scrolling Reel 5/15
+Media loaded successfully: like
+Reel 5 loaded — total: 4
+Scrolling Reel 6/15
+Media loaded successfully: like
+Reel 6 loaded — total: 5
+Scrolling Reel 7/15
+Media loaded successfully: like
+Reel 7 loaded — total: 6
+Scrolling Reel 8/15
+Media loaded successfully: like
+Reel 8 loaded — total: 7
+Scrolling Reel 9/15
+Media loaded successfully: like
+Reel 9 loaded — total: 8
+Scrolling Reel 10/15
+Media loaded successfully: like
+Reel 10 loaded — total: 9
+Scrolling Reel 11/15
+Media loaded successfully: like
+Reel 11 loaded — total: 10
+Scrolling Reel 12/15
+Media loaded successfully: like
+Reel 12 loaded — total: 11
+Scrolling Reel 13/15
+Media loaded successfully: like
+Reel 13 loaded — total: 12
+Scrolling Reel 14/15
+Media loaded successfully: like
+Reel 14 loaded — total: 13
+Scrolling Reel 15/15
+Media loaded successfully: like
+Reel 15 loaded — total: 14
+Total Loaded Instagram Reels: 14/15
+Page loaded successfully: Instagram Reels feed
+Application accessible
+Test completed: test_instagram_blocking
+Assertion result: PASS
+Assertion passed: Instagram blocked=False expected=False
+Application accessible: test_instagram_blocking[com.instagram.android]
+Pass screenshot captured: screenshots\PASS_test_instagram_blocking[com.instagram.android]_1778832257.png
+Test completed: test_instagram_blocking[com.instagram.android]
+Test started: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.jio.media.jiobeats
+Creating Appium WebDriver session for: com.jio.media.jiobeats
+Appium driver session created successfully for: com.jio.media.jiobeats
+Test started: test_jiosaavn_blocking
+JioSaavn blocking validation started
+Page loading started: JioSaavn homepage
+Launching app: com.jio.media.jiobeats
+Screen element count: 150 — screen populated
+App opened successfully: com.jio.media.jiobeats
+Opening JioSaavn search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: JioSaavn search
+Searching JioSaavn for: perfect
+JioSaavn search submitted: perfect
+Opening first JioSaavn song...
+JioSaavn song locator attempt 1: (//android.widget.TextView)[1]
+JioSaavn song playback screen opened
+Validating JioSaavn song playback...
+Media loaded successfully: check #1
+Media loaded successfully: check #2
+Media loaded successfully: check #3
+Media loaded successfully: check #4
+Media loaded successfully: check #5
+Media loaded successfully: check #6
+Page loaded successfully: JioSaavn song playback
+Application accessible
+Test completed: test_jiosaavn_blocking
+Assertion result: PASS
+Assertion passed: JioSaavn blocked=False expected=False
+Application accessible: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Pass screenshot captured: screenshots\PASS_test_jiosaavn_blocking[com.jio.media.jiobeats]_1778832384.png
+Test completed: test_jiosaavn_blocking[com.jio.media.jiobeats]
+Test started: test_linkedin_blocking[com.linkedin.android]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.linkedin.android
+Creating Appium WebDriver session for: com.linkedin.android
+Appium driver session created successfully for: com.linkedin.android
+Test started: test_linkedin_blocking
+LinkedIn blocking validation started
+Page loading started: LinkedIn homepage
+Launching app: com.linkedin.android
+Screen element count: 135 — screen populated
+App opened successfully: com.linkedin.android
+Opening LinkedIn search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: LinkedIn search
+Performing LinkedIn search: jio
+Element clicked successfully: //android.widget.EditText
+LinkedIn search submitted: jio
+Validating LinkedIn search results...
+LinkedIn loaded keyword found: jio
+Page loaded successfully: LinkedIn search results
+
+LINKEDIN BLOCKED: False
+Application accessible
+Test completed: test_linkedin_blocking
+Assertion result: PASS
+Assertion passed: LinkedIn blocked=False (informational only)
+Application accessible: test_linkedin_blocking[com.linkedin.android]
+Pass screenshot captured: screenshots\PASS_test_linkedin_blocking[com.linkedin.android]_1778832447.png
+Test completed: test_linkedin_blocking[com.linkedin.android]
+Test started: test_netflix_blocking[com.netflix.mediaclient]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.netflix.mediaclient
+Creating Appium WebDriver session for: com.netflix.mediaclient
+Appium driver session created successfully for: com.netflix.mediaclient
+Test started: test_netflix_blocking
+Netflix blocking validation started
+Page loading started: Netflix homepage
+Launching app: com.netflix.mediaclient
+Screen element count: 40 — screen populated
+App opened successfully: com.netflix.mediaclient
+Selecting Netflix profile...
+Element clicked successfully: (//android.widget.ImageView)[1]
+Netflix profile selected
+Opening first Netflix content...
+Element clicked successfully: (//android.widget.ImageView)[3]
+First Netflix content item clicked
+Validating Netflix playback...
+Network error detected
+Network error detected
+Failure reason: Netflix playback validation failed — treating as blocked
+Blocked on Layer 7
+Test completed: test_netflix_blocking
+Assertion result: PASS
+Assertion passed: Netflix blocked=True expected=True
+Application accessible: test_netflix_blocking[com.netflix.mediaclient]
+Could not capture pass screenshot: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.validateScreenshot(ScreenshotHelper.java:201)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:139)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:60)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:77)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:267)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:261)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:434)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:361)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:325)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:249)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:172)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:923)
+
+Test completed: test_netflix_blocking[com.netflix.mediaclient]
+Test started: test_reddit_blocking[com.reddit.frontpage]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.reddit.frontpage
+Creating Appium WebDriver session for: com.reddit.frontpage
+Appium driver session created successfully for: com.reddit.frontpage
+Test started: test_reddit_blocking
+Reddit blocking validation started
+Page loading started: Reddit feed
+Launching app: com.reddit.frontpage
+Screen element count: 84 — screen populated
+App opened successfully: com.reddit.frontpage
+Checking Reddit feed — iteration 1/5
+Reddit feed loaded — 4 content keywords found
+Checking Reddit feed — iteration 2/5
+Reddit feed loaded — 4 content keywords found
+Checking Reddit feed — iteration 3/5
+Reddit feed loaded — 4 content keywords found
+Checking Reddit feed — iteration 4/5
+Reddit feed loaded — 4 content keywords found
+Checking Reddit feed — iteration 5/5
+Reddit feed loaded — 4 content keywords found
+Page loaded successfully: Reddit feed
+Application accessible
+Test completed: test_reddit_blocking
+Assertion result: PASS
+Assertion passed: Reddit blocked=False (informational only)
+Application accessible: test_reddit_blocking[com.reddit.frontpage]
+Pass screenshot captured: screenshots\PASS_test_reddit_blocking[com.reddit.frontpage]_1778832579.png
+Test completed: test_reddit_blocking[com.reddit.frontpage]
+Test started: test_snapchat_blocking[com.snapchat.android]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.snapchat.android
+Creating Appium WebDriver session for: com.snapchat.android
+Appium driver session created successfully for: com.snapchat.android
+Test started: test_snapchat_blocking
+Snapchat blocking validation started
+Page loading started: Snapchat Spotlight feed
+Launching app: com.snapchat.android
+Blank screen detected
+Blank screen detected immediately after launching com.snapchat.android
+Opening Snapchat Spotlight...
+Element click failed: //*[contains(@content-desc,"Spotlight")]
+Snapchat Spotlight tab not found — continuing anyway
+Snapchat page-change check 1/15
+Snapchat page did not change — stalled: 1
+Snapchat page-change check 2/15
+Snapchat page did not change — stalled: 2
+Snapchat page-change check 3/15
+Snapchat page did not change — stalled: 3
+Snapchat page-change check 4/15
+Snapchat page did not change — stalled: 4
+Snapchat page-change check 5/15
+Snapchat page did not change — stalled: 5
+Snapchat page-change check 6/15
+Snapchat page did not change — stalled: 6
+Snapchat page-change check 7/15
+Snapchat page did not change — stalled: 7
+Snapchat page-change check 8/15
+Snapchat page did not change — stalled: 8
+Snapchat page-change check 9/15
+Snapchat page did not change — stalled: 9
+Snapchat page-change check 10/15
+Snapchat page did not change — stalled: 10
+Snapchat page-change check 11/15
+Snapchat page did not change — stalled: 11
+Snapchat page-change check 12/15
+Snapchat page did not change — stalled: 12
+Snapchat page-change check 13/15
+Snapchat page did not change — stalled: 13
+Snapchat page-change check 14/15
+Snapchat page did not change — stalled: 14
+Snapchat page-change check 15/15
+Snapchat page did not change — stalled: 15
+Snapchat — Successful changes: 0 | Stalls: 15
+Failure reason: Only 0/15 page changes — threshold is >3
+Blocked on Layer 7
+Test completed: test_snapchat_blocking
+Assertion result: PASS
+Assertion passed: Snapchat blocked=True (informational only)
+Application accessible: test_snapchat_blocking[com.snapchat.android]
+Pass screenshot captured: screenshots\PASS_test_snapchat_blocking[com.snapchat.android]_1778832706.png
+Test completed: test_snapchat_blocking[com.snapchat.android]
+Test started: test_sonyliv_blocking[com.sonyliv]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.sonyliv
+Creating Appium WebDriver session for: com.sonyliv
+Appium driver session created successfully for: com.sonyliv
+Test started: test_sonyliv_blocking
+Sony LIV blocking validation started
+Page loading started: Sony LIV homepage
+Launching app: com.sonyliv
+Screen element count: 132 — screen populated
+App opened successfully: com.sonyliv
+Opening Sony LIV search...
+Element clicked successfully: //*[contains(@content-desc,"Search")]
+Navigation successful: Sony LIV search
+Searching Sony LIV for: ipl
+Sony LIV search submitted: ipl
+Opening first Sony LIV video...
+Sony LIV video locator attempt 1: (//androidx.recyclerview.widget.RecyclerView//android.widget.ImageView)[1]
+Sony LIV video playback screen opened
+Validating Sony LIV playback for 5 minutes...
+Media loaded successfully: check #1
+Media loaded successfully: check #2
+Media loaded successfully: check #3
+Media loaded successfully: check #4
+Media loaded successfully: check #5
+Media loaded successfully: check #6
+Media loaded successfully: check #7
+Media loaded successfully: check #8
+Media loaded successfully: check #9
+Media loaded successfully: check #10
+Media loaded successfully: check #11
+Media loaded successfully: check #12
+Media loaded successfully: check #13
+Media loaded successfully: check #14
+Media loaded successfully: check #15
+Media loaded successfully: check #16
+Media loaded successfully: check #17
+Media loaded successfully: check #18
+Media loaded successfully: check #19
+Media loaded successfully: check #20
+Page loaded successfully: Sony LIV IPL video playback
+Application accessible
+Test completed: test_sonyliv_blocking
+Assertion result: FAIL
+Assertion failed: SonyLiv blocked=False expected=True
+Failure reason: SonyLiv assertion failed — blocked=False expected=True
+Application blocked: test_sonyliv_blocking[com.sonyliv]
+Failure reason: Test failed: test_sonyliv_blocking[com.sonyliv]
+Screenshot saved: screenshots\FAIL_test_sonyliv_blocking[com.sonyliv]_1778833099.png
+Screenshot captured: screenshots\FAIL_test_sonyliv_blocking[com.sonyliv]_1778833099.png
+Test completed: test_sonyliv_blocking[com.sonyliv]
+Test started: test_telegram_blocking[org.telegram.messenger]
+Checking Appium server: http://127.0.0.1:4723
+Launching org.telegram.messenger
+Creating Appium WebDriver session for: org.telegram.messenger
+Appium driver session created successfully for: org.telegram.messenger
+Test started: test_telegram_blocking
+Telegram blocking validation started
+Page loading started: Telegram homepage
+Launching app: org.telegram.messenger
+Screen element count: 68 — screen populated
+App opened successfully: org.telegram.messenger
+Opening Telegram recent chat...
+Navigation successful: Telegram recent chat
+Sending Telegram message: hi
+Telegram message sent: hi
+Telegram message delivered: hi
+Telegram message 1 success — total: 1
+Sending Telegram message: hello
+Telegram message sent: hello
+Telegram message delivered: hello
+Telegram message 2 success — total: 2
+Sending Telegram message: telegram_test
+Telegram message sent: telegram_test
+Telegram message delivered: telegram_test
+Telegram message 3 success — total: 3
+Telegram — Successful: 3 | Failed: 0
+Page loaded successfully: Telegram messaging
+Application accessible
+Test completed: test_telegram_blocking
+Assertion result: PASS
+Assertion passed: Telegram blocked=False (informational only)
+Application accessible: test_telegram_blocking[org.telegram.messenger]
+Pass screenshot captured: screenshots\PASS_test_telegram_blocking[org.telegram.messenger]_1778833173.png
+Test completed: test_telegram_blocking[org.telegram.messenger]
+Test started: test_urls_blocking[com.android.chrome]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.android.chrome
+Creating Appium WebDriver session for: com.android.chrome
+Appium driver session created successfully for: com.android.chrome
+Test started: test_urls_blocking
+URL filtering blocking validation started
+Page loading started: Chrome browser
+Launching Chrome browser...
+Launching app: com.android.chrome
+Screen element count: 98 — screen populated
+App opened successfully: com.android.chrome
+Testing URL 1/4: https://instagram.com
+Opening URL: https://instagram.com
+Element clicked successfully: //*[@resource-id="com.android.chrome:id/search_box_text"]
+Waiting for website response: https://instagram.com
+Real webpage elements detected: 3
+Page loaded successfully: website loaded in Chrome
+URL accessible: https://instagram.com
+Testing URL 2/4: https://facebook.com
+Opening URL: https://facebook.com
+Element clicked successfully: //*[@resource-id="com.android.chrome:id/search_box_text"]
+Waiting for website response: https://facebook.com
+Real webpage elements detected: 2
+Page loaded successfully: website loaded in Chrome
+URL accessible: https://facebook.com
+Testing URL 3/4: https://youtube.com
+Opening URL: https://youtube.com
+Element clicked successfully: //*[@resource-id="com.android.chrome:id/search_box_text"]
+Waiting for website response: https://youtube.com
+Real webpage elements detected: 4
+Page loaded successfully: website loaded in Chrome
+URL accessible: https://youtube.com
+Testing URL 4/4: https://linkedin.com
+Opening URL: https://linkedin.com
+Element clicked successfully: //*[@resource-id="com.android.chrome:id/search_box_text"]
+Waiting for website response: https://linkedin.com
+Real webpage elements detected: 3
+Page loaded successfully: website loaded in Chrome
+URL accessible: https://linkedin.com
+URL validation — Successful: 4 | Failed: 0
+Page loaded successfully: URL accessibility validation
+Application accessible
+Test completed: test_urls_blocking
+Assertion result: PASS
+Assertion passed: URLs blocked=False expected=False
+Application accessible: test_urls_blocking[com.android.chrome]
+Pass screenshot captured: screenshots\PASS_test_urls_blocking[com.android.chrome]_1778833583.png
+Test completed: test_urls_blocking[com.android.chrome]
+Test started: test_whatsapp_blocking[com.whatsapp]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.whatsapp
+Creating Appium WebDriver session for: com.whatsapp
+Appium driver session created successfully for: com.whatsapp
+Test started: test_whatsapp_blocking
+WhatsApp blocking validation started
+Page loading started: WhatsApp homepage
+Launching app: com.whatsapp
+Screen element count: 170 — screen populated
+App opened successfully: com.whatsapp
+Opening first available WhatsApp chat...
+Element clicked successfully: (//androidx.recyclerview.widget.RecyclerView/*)[1]
+Navigation successful: WhatsApp chat conversation
+Sending WhatsApp message: testing
+Failure reason: Failed typing WhatsApp message — input box not found
+WhatsApp message 1 failed — total failures: 1
+Retry 2/3 | Reason: previous message failed
+Sending WhatsApp message: hello
+Failure reason: Failed typing WhatsApp message — input box not found
+WhatsApp message 2 failed — total failures: 2
+Retry 3/3 | Reason: previous message failed
+Sending WhatsApp message: layer7
+Failure reason: Failed typing WhatsApp message — input box not found
+WhatsApp message 3 failed — total failures: 3
+WhatsApp — Success: 0 | Failed: 3
+Failure reason: 3 messages failed — threshold is <2 failures
+Blocked on Layer 7
+Test completed: test_whatsapp_blocking
+Assertion result: FAIL
+Assertion failed: WhatsApp blocked=True expected=False
+Failure reason: WhatsApp assertion failed — blocked=True expected=False
+Application blocked: test_whatsapp_blocking[com.whatsapp]
+Failure reason: Test failed: test_whatsapp_blocking[com.whatsapp]
+Screenshot saved: screenshots\FAIL_test_whatsapp_blocking[com.whatsapp]_1778833736.png
+Screenshot captured: screenshots\FAIL_test_whatsapp_blocking[com.whatsapp]_1778833736.png
+Test completed: test_whatsapp_blocking[com.whatsapp]
+Test started: test_youtube_blocking[com.google.android.youtube]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.google.android.youtube
+Creating Appium WebDriver session for: com.google.android.youtube
+Test completed: test_youtube_blocking[com.google.android.youtube]
+Test started: test_zee5_blocking[com.graymatrix.did]
+Checking Appium server: http://127.0.0.1:4723
+Launching com.graymatrix.did
+Creating Appium WebDriver session for: com.graymatrix.did
+Appium driver session created successfully for: com.graymatrix.did
+Test started: test_zee5_blocking
+ZEE5 blocking validation started
+Page loading started: ZEE5 homepage
+Launching app: com.graymatrix.did
+Blank screen detected
+Blank screen detected immediately after launching com.graymatrix.did
+Opening ZEE5 search...
+Element click failed: //*[contains(@content-desc,"Search")]
+Failure reason: ZEE5 search icon not found
+Blocked on Layer 7
+Test completed: test_zee5_blocking
+Assertion result: PASS
+Assertion passed: ZEE5 blocked=True expected=True
+Application accessible: test_zee5_blocking[com.graymatrix.did]
+Pass screenshot captured: screenshots\PASS_test_zee5_blocking[com.graymatrix.did]_1778833823.png
+Test completed: test_zee5_blocking[com.graymatrix.did]
